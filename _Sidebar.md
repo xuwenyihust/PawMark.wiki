@@ -2,5 +2,5 @@
 
 - [[Home]]
 - Applications
-  - [Spark Jar](Applications/SparkJar)
+  - [[Spark Jar]]
   - [[Notebook]]
