@@ -14,5 +14,7 @@ To access the History Server, you can directly go to the GKE's `Gateways, Servic
 <img width="408" alt="截屏2024-01-08 下午3 24 12" src="https://github.com/xuwenyihust/DataPulse/assets/7127935/6ec3336d-9b02-440d-a71d-fd07a2dce971">
 
 ## Event Logs
+Spark History Server are backed by event logs. 
 
+The event logs are configured to be stored in **GCS**.
 
