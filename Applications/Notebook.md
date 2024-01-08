@@ -9,7 +9,7 @@ The notebook image uses the [wenyixu101/all-spark-notebook](https://hub.docker.c
 
 To create a notebook, access the following service:
 
-<img width="1919" alt="截屏2024-01-08 下午3 32 36" src="https://github.com/xuwenyihust/DataPulse/assets/7127935/3fed06ec-a373-41ce-8d2a-5a8c8ed69a24">
+<img width="1390" alt="截屏2024-01-08 下午3 46 20" src="https://github.com/xuwenyihust/DataPulse/assets/7127935/c15dfcec-9dbd-49dc-ad40-5511cbefc4c7">
 
 ### Create Spark Session
 
