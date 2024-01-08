@@ -30,3 +30,17 @@ The notebook files are persisted in GCS.
 
 ### Event Log Persistence
 The event logs of notebook pyspark applications are persisted in GCS.
+
+## Startup Script
+The auto creation of Spark session is done by the startup script [`startup.py`](https://github.com/xuwenyihust/DataPulse/blob/main/docker/jupyter-notebook/startup.py)
+
+It will do the following things:
+- Sync the notebook files from **GCS** to the local directory
+- Create a **Spark session**
+- Find out the **Spark UI** link
+- Output the Spark Session information and Spark UI link
+
+## Post-Save Hook
+The post-save hook is implemented in [`gcs_save_hook.py`](https://github.com/xuwenyihust/DataPulse/blob/main/docker/jupyter-notebook/gcs_save_hook.py)
+
+It will automatically sync the notebook files to **GCS** after each save.
