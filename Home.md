@@ -1,1 +1,4 @@
-Welcome to the Data-Platform wiki!
+# Applications
+
+
+# Spark History Server
