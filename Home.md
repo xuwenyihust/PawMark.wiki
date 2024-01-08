@@ -1,4 +1,1 @@
-# Applications
-
-
-# Spark History Server
+Welcome to the Wiki of DataPulse!
