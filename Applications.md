@@ -3,7 +3,7 @@
 
 # Spark Jar
 <details>
-<summary>**Steps**</summary>
+<summary>Steps</summary>
 
 * Step1: Setup Configuration
   ```bash
