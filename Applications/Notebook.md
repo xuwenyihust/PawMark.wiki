@@ -3,7 +3,7 @@ DataPulse supports running Jupyter notebooks with PySpark integration on Kuberne
 
 ## QuickStart
 ### Create Notebook
-Notebook is delpoyed as a Kubernetes deployment, and exposed as a Kubernetes **service**. 
+Notebook is delpoyed as a Kubernetes deployment, and exposed as a Kubernetes **service** named **notebook**. 
 
 The notebook image uses the [wenyixu101/all-spark-notebook](https://hub.docker.com/repository/docker/wenyixu101/all-spark-notebook/general).
 
@@ -21,6 +21,10 @@ start()
 ![image](https://github.com/xuwenyihust/DataPulse/assets/7127935/a37061e0-eb01-454f-8690-fd49551b0160)
 
 ### Access Spark UI
+The Spark UI link will also be given after the Spark session is created.
+
+
+
 
 ### Notebook Persistence
 
