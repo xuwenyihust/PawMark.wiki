@@ -9,18 +9,18 @@ The notebook image uses the [wenyixu101/all-spark-notebook](https://hub.docker.c
 
 To create a notebook, access the following service:
 
-![Alt text](<截屏2024-01-08 下午3.46.20.png>)
+<img width="1919" alt="截屏2024-01-08 下午3 32 36" src="https://github.com/xuwenyihust/DataPulse/assets/7127935/3fed06ec-a373-41ce-8d2a-5a8c8ed69a24">
+
+### Create Spark Session
 
 Within the notebook, run the following code to automatically create a Spark session:
 ```python
 start()
 ```
 
+![image](https://github.com/xuwenyihust/DataPulse/assets/7127935/a37061e0-eb01-454f-8690-fd49551b0160)
 
-
-### Create Spark Session
-
-### Check Spark UI
+### Access Spark UI
 
 ### Notebook Persistence
 
