@@ -1,5 +1,9 @@
+# Notebook
+
+
 # Spark Jar
-**Steps**
+<details>
+<summary>**Steps**</summary>
 
 * Step1: Setup Configuration
   ```bash
@@ -23,3 +27,4 @@
   ```bash
   source bin/submit_spark_app.sh --image APP_IMAGE --name APP_NAME --main MAIN_CLASS --jar JAR_FILE
   ```
+</details>
