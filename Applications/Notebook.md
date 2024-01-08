@@ -23,7 +23,7 @@ start()
 ### Access Spark UI
 The Spark UI link will also be given after the Spark session is created.
 
-
+![image](https://github.com/xuwenyihust/DataPulse/assets/7127935/12e8664c-6272-4e10-861a-2aa8280c8252)
 
 
 ### Notebook Persistence
