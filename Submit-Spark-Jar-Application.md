@@ -1,5 +1,8 @@
 #### Step1: Setup Configuration
-Same as above.
+```bash
+cp bin/env_template.yaml bin/env.yaml
+```
+Fill in the `env.yaml` file with your own configurations.
 
 #### Step2: Create a Kubernetes cluster on GCP
 Same as above.
