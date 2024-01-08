@@ -11,7 +11,7 @@ DataPulse is currently deployed in GKE.
 
 To access the History Server, you can directly go to the GKE's `Gateways, Services & Ingress` section and find the `spark-history-server` service. 
 
-![Alt text](/assets/images/spark-history-server.png)
+![Alt text](https://github.com/xuwenyihust/DataPulse/assets/images/spark-history-server.png)
 
 ## Event Logs
 
