@@ -4,3 +4,5 @@
 - Applications
   - [[Spark Jar]]
   - [[Notebook]]
+- Monitoring
+  - [[History Server]]
